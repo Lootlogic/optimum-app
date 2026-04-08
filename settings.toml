@@ -1,0 +1,8 @@
+[project]
+main_keyword      = "optimum app"   # e.g. "lucidchart full version free download"
+app_name          = "Optimum"   # e.g. "LucidChart"
+short_description = "Optimum app streamlines your daily tasks with personalized organization and productivity tools for better time management."   # e.g. "Professional diagramming tool for flowcharts and mind maps"
+meta_description  = "Explore the Optimum app documentation site for a comprehensive download guide, an overview of features, and answers to frequently asked questions to enhance your experience."   # 150-300 chars — shown in Google search results
+release_date      = "2026-04-08"   # e.g. "2026-04-07"
+
+additional_pages = ["optimum app macbook pro", "optimum windows", "optimum cell phone", "optimum app laptop"]
